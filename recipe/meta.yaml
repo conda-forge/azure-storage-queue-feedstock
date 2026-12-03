@@ -1,6 +1,6 @@
 {% set name = "azure-storage-queue" %}
-{% set version = "12.18.1" %}
-{% set sha256 = "ed52931a9fbff1383a198d2d90b9692535a31e0339193ccfd5aa75cdc1808d1d" %}
+{% set version = "12.18.2" %}
+{% set sha256 = "54449b5b3c20007dee6cb729f0623faa25c4674ff51f147f042656071bc71686" %}
 
 package:
   name: {{ name|lower }}
